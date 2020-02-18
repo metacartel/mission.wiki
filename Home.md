@@ -1,12 +1,9 @@
-# MetaCartel Onboarding List
-
-How MetaCartel thinks about Web 3.0
-
-### Overview
+# Overview
 
 - 🌲 [Our mission and values](http://mission.metacartel.org/)
 - 🔮 [Web 3 Manifesto ](https://github.com/metacartel/mission/blob/master/web3-manifesto.md)
 - 📖 [Origins of MetaCartel](https://www.metacartel.org/folklore)
+- 👑 [Ecosystem overview (Feb 2020)](https://medium.com/metacartel/metacartel-ecosystem-update-2020-90713dbf8f01)
 
 ### MetaCartel member highlights
 
@@ -16,6 +13,10 @@ How MetaCartel thinks about Web 3.0
 - [Alex Masmej](https://medium.com/metacartel/meet-alex-masmejean-the-metacartel-dropout-41a13d3cd6c3)
 - [James Waugh](https://medium.com/metacartel/meet-james-waugh-the-daoenomic-kiwi-b7e5770c1703)
 - [Peth](https://medium.com/metacartel/meet-peth-the-dao-coordinator-24af95a4bb97)
+
+
+***
+
 
 ### Books/podcast/blogs to read
 
