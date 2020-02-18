@@ -16,6 +16,10 @@ _Recommended: Read and explore these resources in order of listing_
 **History and contextual background around Cryptography and Decentralized systems**
 - [Before Bitcoin](https://medium.com/@pet3rpan/history-of-things-before-bitcoin-cryptocurrency-part-one-e199f02ca380)
   - An article series exploring the history of cryptography and decentralized systems that lead up to the creation of Bitcoin. Web 3 didn't come out of thin air, the philosophy of crypto started with the very creation and invention of modern-day cryptography, and has since been closely coupled with the rise of the internet.
+- [Cryptoanarchist Manifesto (1992)](https://www.activism.net/cypherpunk/crypto-anarchy.html)
+- [Cypherpunk Manifesto (1993)](https://www.activism.net/cypherpunk/manifesto.html)
+- [Cyphernomicon (1994)](https://github.com/drwasho/Cyphernomicon/blob/master/02-MFAQ/02-MFAQ.md)
+- [Cypherpunk 90s Mailing list Archives](http://mailing-list-archive.cryptoanarchy.wiki/)
 
 **Introduction into the strengths of DAOs and Decentralized Coordination** 
 - [Starfish Spider Unstoppable Leaderless Organizations](https://www.amazon.com.au/Starfish-Spider-Unstoppable-Leaderless-Organizations-ebook/dp/B000S1LU3M)
