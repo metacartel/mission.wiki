@@ -1,6 +1,21 @@
 # MetaCartel Onboarding List
 
+What MetaCartel believes in and how we think about Web 3.0
 
+### Overview
+
+- 🌲 [Our mission and values](http://mission.metacartel.org/)
+- 🔮 [Web 3 Manifesto ](https://github.com/metacartel/mission/blob/master/web3-manifesto.md)
+- 📖 [Origins of MetaCartel](https://www.metacartel.org/folklore)
+
+### MetaCartel member highlights
+
+- [Drew Harding](https://medium.com/metacartel/meet-drew-harding-the-product-shamen-8ed6e978e91f)
+- [James Young](https://medium.com/metacartel/meet-james-young-captain-dao-2be5c5726b89)
+- [Team Odyssy](https://medium.com/metacartel/meet-odyssy-the-dao-launchers-d25fea4e169f)
+- [Alex Masmej](https://medium.com/metacartel/meet-alex-masmejean-the-metacartel-dropout-41a13d3cd6c3)
+- [James Waugh](https://medium.com/metacartel/meet-james-waugh-the-daoenomic-kiwi-b7e5770c1703)
+- [Peth](https://medium.com/metacartel/meet-peth-the-dao-coordinator-24af95a4bb97)
 ### Books/podcast/blogs to read
 
 These materials here are CORE to the work we are doing in Web 3, they heavily revolve around historical context and will shape your mental model for the coming years. If you go study these materials well, you'll have a deeper appreciation of the technological and social implications of Web 3 and more importantly, you'll immediately 
